@@ -1,5 +1,7 @@
 # Landslide Susceptibility Mapping with Spatial Cross-Validation
 
+[![CI](https://github.com/jannatulferdos24/landslide-susceptibility-ml/actions/workflows/ci.yml/badge.svg)](https://github.com/jannatulferdos24/landslide-susceptibility-ml/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) <!-- after Zenodo: add [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+
 A machine-learning workflow for landslide susceptibility zoning that is **honest about spatial autocorrelation**: models are compared with **spatial block cross-validation**, so neighbouring pixels never appear in both training and test data. Random k-fold CV on raster samples typically inflates accuracy.
 
 ![Susceptibility](outputs/landslide_susceptibility.png)
@@ -38,6 +40,13 @@ One row per raster cell: `row`, `col` (raster indices used for spatial blocks an
 
 ## Limitations
 Presence/absence sampling choices, inventory completeness and the block size all affect results. Report the spatial-CV metric, not a random-split metric.
+
+## Tests
+```bash
+pip install pytest
+pytest -q
+```
+Conda users can instead run `conda env create -f environment.yml`. Continuous integration runs the tests on every push.
 
 ## Citation
 If you use this code, please cite it (a Zenodo DOI can be added after your first release):

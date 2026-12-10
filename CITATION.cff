@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Landslide Susceptibility Mapping with Spatial Cross-Validation"
+abstract: "Machine-learning landslide susceptibility workflow validated with spatial block cross-validation."
+authors:
+  - family-names: Ferdos
+    given-names: Jannatul
+    orcid: "https://orcid.org/0009-0004-1106-4015"
+    affiliation: "Hamdard University Bangladesh"
+    email: "ferdos@hamdarduniversity.edu.bd"
+repository-code: "https://github.com/jannatulferdos24/landslide-susceptibility-ml"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-10"
+keywords:
+  - landslide
+  - susceptibility mapping
+  - machine learning
+  - spatial cross-validation
+# After your first Zenodo release, add:  doi: "10.5281/zenodo.XXXXXXX"
