@@ -1,0 +1,34 @@
+{
+  "n_training_samples": 1142,
+  "spatial_cv_auc": {
+    "Logistic regression": {
+      "auc_mean": 0.859,
+      "auc_sd": 0.035
+    },
+    "Random forest": {
+      "auc_mean": 0.84,
+      "auc_sd": 0.042
+    },
+    "Gradient boosting": {
+      "auc_mean": 0.842,
+      "auc_sd": 0.05
+    }
+  },
+  "best_model": "Logistic regression",
+  "permutation_importance": {
+    "elevation_m": 0.0002,
+    "slope_deg": 0.0037,
+    "rainfall_mm": 0.0143,
+    "ndvi": 0.0188,
+    "dist_stream_m": 0.0685,
+    "dist_road_m": 0.076,
+    "lithology": 0.1324
+  },
+  "landslide_frequency_by_class": {
+    "Very low": 0.001,
+    "Low": 0.0042,
+    "Moderate": 0.0094,
+    "High": 0.0299,
+    "Very high": 0.1538
+  }
+}

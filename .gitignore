@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+# large rasters / downloads: keep out of git, link to the source in the README instead
+*.tif
+*.tiff
+*.nc
+*.zip
+data/raw/
